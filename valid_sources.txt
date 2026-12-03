@@ -29,7 +29,6 @@ https://github.com/ZhangZsky/FnDepot
 https://github.com/Zyc009234/x.erp
 https://github.com/aimercat1994/FnDepot
 https://github.com/alexwcy123/FnDepot
-https://github.com/anxiangyipiao/LitePan-fpk
 https://github.com/bekafka/FnDepot
 https://github.com/ccrabit/FnDepot
 https://github.com/ccyo-fang/FnDepot
@@ -65,6 +64,7 @@ https://github.com/moxyis/FnDepot
 https://github.com/moyilong/ofterm
 https://github.com/narrator-z/FnDepot
 https://github.com/qilin-zhu/FnDepot
+https://github.com/qilin-zhu/LitePan-fpk
 https://github.com/renlixing87/FnDepot
 https://github.com/rockchild2332/fnos-apps-fndepot
 https://github.com/shuangji66/FnDepot
