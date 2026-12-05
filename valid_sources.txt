@@ -18,6 +18,7 @@ https://github.com/Jadeiin/FnDepot
 https://github.com/JaxSupero/FnDepot
 https://github.com/Kasbuky-sudo/FnDepot
 https://github.com/LiuLiuxc/FnDepot
+https://github.com/LynnLin-beep/FnDepot
 https://github.com/Maluslock/FnDepot
 https://github.com/Mike-hd123/FnDepot
 https://github.com/MisiteQ/FnDepot
@@ -38,7 +39,6 @@ https://github.com/chuanwen168/FnDepot
 https://github.com/cliii-one/FnDepot
 https://github.com/cmbya/FnDepot
 https://github.com/ctllo-bit/FnDepot
-https://github.com/fangfuzha/FnDepot
 https://github.com/firewelly/FnDepot
 https://github.com/frankluise5220/FnDepot
 https://github.com/fyzhu/FnDepot
