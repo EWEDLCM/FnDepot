@@ -31,6 +31,7 @@ https://github.com/ZhangZsky/FnDepot
 https://github.com/Zyc009234/x.erp
 https://github.com/aimercat1994/FnDepot
 https://github.com/alexwcy123/FnDepot
+https://github.com/anu-agent/lemon-muisc
 https://github.com/bekafka/FnDepot
 https://github.com/ccrabit/FnDepot
 https://github.com/ccyo-fang/FnDepot
@@ -85,6 +86,7 @@ https://github.com/xfengyin/FnDepot
 https://github.com/xnkyn/FnDepot
 https://github.com/yaya918/FnDepot
 https://github.com/yuexps/FnDepot
+https://github.com/ywbwtw/FnDepot
 https://github.com/zcc050/FnDepot
 https://github.com/zunney/FnDepot
 https://github.com/zyp1690/FnDepot
