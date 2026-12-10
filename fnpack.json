@@ -10,8 +10,12 @@
     "fntermx": {
       "display_name": "FntermX 终端",
       "desc": "一款支持持久化、本地终端和远程 SSH 连接管理的终端应用。",
-      "platform": ["x86"],
-      "categories": ["系统工具"],
+      "platform": [
+        "x86"
+      ],
+      "categories": [
+        "系统工具"
+      ],
       "icon_url": "./fntermx/ICON.PNG",
       "preview_urls": [
         "./fntermx/Preview/1.png",
@@ -60,8 +64,12 @@
     "picoclaw": {
       "display_name": "PicoClaw",
       "desc": "皮皮虾，超轻量级个人 AI 助手，支持多种 LLM 提供商，比小龙虾更小、更轻快、更安全。",
-      "platform": ["all"],
-      "categories": ["AI赋能"],
+      "platform": [
+        "all"
+      ],
+      "categories": [
+        "AI赋能"
+      ],
       "icon_url": "./picoclaw/ICON.PNG",
       "preview_urls": [
         "./picoclaw/Preview/1.png",
@@ -96,8 +104,12 @@
     "flatcms": {
       "display_name": "FlatCMS-极速建站",
       "desc": "极速创建和管理个人网站，支持三级目录导航、移动端管理、多语言、Markdown 导入和 ZIP 离线备份。",
-      "platform": ["x86"],
-      "categories": ["编程开发"],
+      "platform": [
+        "x86"
+      ],
+      "categories": [
+        "编程开发"
+      ],
       "icon_url": "./flatcms/ICON.PNG",
       "readme_url": "./flatcms/README.md",
       "bug_report_url": "https://github.com/EWEDLCM/FnDepot/issues",
@@ -126,8 +138,12 @@
     "flatnas": {
       "display_name": "FlatNas导航",
       "desc": "支持多端同步的个人导航页与仪表盘，提供文件传输、备忘录、RSS、日历、天气和待办等组件。",
-      "platform": ["all"],
-      "categories": ["生活服务"],
+      "platform": [
+        "all"
+      ],
+      "categories": [
+        "生活服务"
+      ],
       "icon_url": "./flatnas/ICON.PNG",
       "preview_urls": [
         "./flatnas/Preview/1.png",
@@ -161,29 +177,33 @@
     "novelsite": {
       "display_name": "番茄书城",
       "desc": "自建小说阅读站：番茄风格手机阅读前台 + 单后台管理。支持读者/作者双身份、作者投稿审核、章节定时发布、整本分章导入，以及可配置的阅读页广告位。",
-      "platform": ["all"],
-      "categories": ["影音娱乐"],
+      "platform": [
+        "all"
+      ],
+      "categories": [
+        "影音娱乐"
+      ],
       "icon_url": "./novelsite/ICON.PNG",
       "readme_url": "./novelsite/README.md",
       "bug_report_url": "https://github.com/xyy592403989/novel-site/issues",
-      "maintainer": "伟业制衣",
+      "maintainer": "拯救不开心",
       "maintainer_url": "https://github.com/xyy592403989/novel-site",
-      "distributor": "伟业制衣",
+      "distributor": "拯救不开心",
       "distributor_url": "https://github.com/xyy592403989/novel-site",
       "run_as": "package",
       "install_type": "",
       "is_docker": false,
       "service_port": "8090",
       "releases": {
-        "1.18.0": {
-          "changelog": "读者/作者分开注册、登录共用；作者端可上传书籍与章节并定时发布；站长后台改为审核；广告入口按素材开关，3 个视频免 30 分钟、累计 10 个免至次日 6:00。",
-          "updated_at": "2026-12-10T18:45:00+08:00",
+        "1.18.2": {
+          "changelog": "开发者名称改为「拯救不开心」；阅读页顶部去掉重复搜索与 A-/A+，拉开书架/下载间距，加大返回点击区；插屏广告每 20 页一次，图片 10 秒免 10 分钟、视频 30 秒免 20 分钟。",
+          "updated_at": "2026-12-10T19:08:00+08:00",
           "os_min_version": "0.9.0",
           "packages": {
             "all": {
-              "download_url": "https://github.com/xyy592403989/novel-site/releases/download/v1.18.0/novelsite-1.18.0-arm.fpk",
-              "sha256": "716f15994760fc289538a08413fd30b40c65b976d28ff353136c21830b13c01a",
-              "size": 2537110
+              "download_url": "https://github.com/xyy592403989/novel-site/releases/download/v1.18.2/novelsite-1.18.2-arm.fpk",
+              "sha256": "3fe55a66adbe08cba83580ed34b4213c47d9b1ed6c9b5c4d2f8ecafe69b661dd",
+              "size": 2536894
             }
           }
         }
