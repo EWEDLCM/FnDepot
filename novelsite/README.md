@@ -25,8 +25,10 @@
 
 ## 项目
 
+- 开发者：拯救不开心
+
 - 源码与更新：https://github.com/xyy592403989/novel-site
-- 当前版本：1.18.0
+- 当前版本：1.18.2
 - 问题反馈：https://github.com/xyy592403989/novel-site/issues
 
 > 不要把 8090 直接映射到公网。对外请走反向代理并加认证，`/admin` 与 `/api/admin` 只保留内网访问。
