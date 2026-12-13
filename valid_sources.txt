@@ -38,7 +38,6 @@ https://github.com/chenpingonline/FnDepot
 https://github.com/chens-hi/FnDepot
 https://github.com/chuanwen168/FnDepot
 https://github.com/cliii-one/FnDepot
-https://github.com/cmbya/FnDepot
 https://github.com/ctllo-bit/FnDepot
 https://github.com/firewelly/FnDepot
 https://github.com/frankluise5220/FnDepot
@@ -48,6 +47,7 @@ https://github.com/hbestm/FnDepot
 https://github.com/hhxs2025/FnDepot
 https://github.com/huohen92/AniFeed-FnDepot
 https://github.com/iqiuzixuan/fnmonitor
+https://github.com/jia070310/lemon-music
 https://github.com/jiaaom/FnDepot
 https://github.com/jianzhichu/FnDepot
 https://github.com/jimboo7339/FnDepot
