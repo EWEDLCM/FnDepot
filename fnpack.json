@@ -157,6 +157,34 @@
           }
         }
       }
+    },
+    "fnmusic-pro": {
+      "display_name": "音乐增强 Pro",
+      "desc": "装在飞牛 NAS 上，为官方「飞牛音乐」补齐在线能力：多平台搜索与取流、在线歌单与榜单、下载/边听边存/收藏即存、独立歌单下载（网易云/QQ音乐/酷狗/酷我/汽水音乐）、曲库洗版（低码率 MP3 升级无损 FLAC）。未授权时仅显示授权页，不接管官方请求，飞牛音乐本身照常可用；支持 72 小时试用。",
+      "platform": ["all"],
+      "categories": ["影音娱乐"],
+      "icon_url": "./fnmusic-pro/ICON.PNG",
+      "readme_url": "./fnmusic-pro/README.md",
+      "bug_report_url": "https://github.com/Traceci/fnmusic-pro/issues",
+      "maintainer": "Traceci",
+      "maintainer_url": "https://github.com/Traceci",
+      "run_as": "root",
+      "install_type": "",
+      "is_docker": false,
+      "service_port": "17984",
+      "releases": {
+        "2.0.1": {
+          "changelog": "因 2.0.0 安装包存在缺陷（激活与试用误报「跨站请求被拒绝」、歌单下载解析报错），已下架撤包；以上问题均已在 2.0.1 修复。包含 2.0.0 全部新功能：面板七页重做、曲库洗版、歌单下载、一键 72 小时试用、双保存路径与目录选择等。覆盖安装保留配置、收藏、音源与授权状态。",
+          "updated_at": "2026-12-19T08:19:37+08:00",
+          "packages": {
+            "all": {
+              "download_url": "./fnmusic-pro/fnmusic-pro-2.0.1.fpk",
+              "sha256": "823f5e5b3fa2b8d76b1cad6f20f64a2e3910885dbec6cb29e100732bcd621404",
+              "size": 2267113
+            }
+          }
+        }
+      }
     }
   }
 }
