@@ -82,6 +82,7 @@ https://github.com/upchr/FnDepot
 https://github.com/w5456448820/FnDepot
 https://github.com/wangbujiangwude/fndepot-source
 https://github.com/wanjianmojun/FnDepot
+https://github.com/x1027966382/FnDepot-WorkBuddy
 https://github.com/xfengyin/FnDepot
 https://github.com/xnkyn/FnDepot
 https://github.com/yaya918/FnDepot
