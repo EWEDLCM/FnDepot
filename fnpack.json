@@ -1,158 +1,61 @@
 {
   "schema_version": "2",
   "source_info": {
-    "name": "猫窝",
-    "author": "EWEDL",
-    "homepage": "https://cn.bing.com/",
-    "description": "FnDepot 外部源 V2 单文件测试源"
+    "name": "音乐增强 Pro",
+    "author": "Traceci",
+    "homepage": "https://github.com/Traceci/fnmusic-pro",
+    "description": "为飞牛官方「飞牛音乐」补齐在线搜索、多平台取流、歌单榜单、下载、歌单下载与曲库洗版的增强应用。"
   },
   "apps": {
-    "fntermx": {
-      "display_name": "FntermX 终端",
-      "desc": "一款支持持久化、本地终端和远程 SSH 连接管理的终端应用。",
-      "platform": ["x86"],
-      "categories": ["系统工具"],
-      "icon_url": "./fntermx/ICON.PNG",
-      "preview_urls": [
-        "./fntermx/Preview/1.png",
-        "./fntermx/Preview/2.png",
-        "./fntermx/Preview/3.png",
-        "./fntermx/Preview/4.png",
-        "./fntermx/Preview/5.png"
+    "fnmusic-pro": {
+      "display_name": "音乐增强 Pro",
+      "desc": "装在飞牛 NAS 上，为官方「飞牛音乐」补齐在线能力：多平台搜索与取流、在线歌单与榜单、下载/边听边存/收藏即存、独立歌单下载（网易云/QQ音乐/酷狗/酷我/汽水音乐）、曲库洗版（低码率 MP3 升级无损 FLAC）。未授权时仅显示授权页，不接管官方请求，飞牛音乐本身照常可用；支持 72 小时试用。",
+      "platform": [
+        "all"
       ],
-      "readme_url": "./fntermx/README.md",
-      "bug_report_url": "https://github.com/EWEDLCM/FnDepot/issues",
-      "maintainer": "EWEDL",
-      "maintainer_url": "https://club.fnnas.com/home.php?mod=space&uid=5411",
-      "distributor": "EWEDL",
-      "distributor_url": "https://mp.weixin.qq.com/mp/appmsgalbum?__biz=Mzk0MzY4NjAyNw==&action=getalbum&album_id=4241788136759492623",
-      "run_as": "package",
-      "install_type": "root",
+      "categories": [
+        "影音娱乐"
+      ],
+      "icon_url": "https://raw.githubusercontent.com/Traceci/fnmusic-pro/main/ICON.PNG",
+      "readme_url": "https://raw.githubusercontent.com/Traceci/fnmusic-pro/main/README.md",
+      "bug_report_url": "https://github.com/Traceci/fnmusic-pro/issues",
+      "maintainer": "Traceci",
+      "maintainer_url": "https://github.com/Traceci",
+      "run_as": "root",
+      "install_type": "",
       "is_docker": false,
-      "service_port": "",
+      "service_port": "17984",
       "releases": {
-        "1.1.7": {
-          "changelog": "修复统一网关身份认证问题。",
-          "updated_at": "2026-07-11T18:18:05+08:00",
-          "os_min_version": "1.1.31",
+        "2.0.2": {
+          "changelog": "面板界面调整（日间文字提亮/夜间降亮、平滑折线图、底层环境默认折叠、日志与歌单队列最新在上、歌单下载页按钮与队列优化），不改变功能逻辑。2.0.1 已修复的跨站误拒 403 与歌单解析 404/501 继续保持。覆盖安装保留配置、收藏、音源与授权状态。",
+          "updated_at": "2026-12-22T04:39:00Z",
           "packages": {
-            "x86": {
-              "download_url": "./fntermx/fpk/fntermx_v1.1.7.fpk",
-              "sha256": "4ed95fb2a7f55af8d2124de6c18095b5d33e47d8d76424b0eee870f9e95b1981",
-              "size": 30212497
+            "all": {
+              "download_url": "https://github.com/Traceci/fnmusic-pro/releases/download/v2.0.2/fnmusic-pro-2.0.2.fpk",
+              "sha256": "498bd7bfa0112dafed52f0d427feb7381301e58df665d91f7c62c3e163b69fce",
+              "size": 2514949
             }
           }
         },
-        "1.1.9": {
-          "changelog": "适配fnOS新版HttpOnly认证网关，修复本地终端认证失败和SSH配置保存失败，并增强应用JWT请求隔离",
-          "updated_at": "2026-09-05T13:49:32+08:00",
-          "os_min_version": "1.1.31",
-          "packages": {
-            "x86": {
-              "download_url": "./fntermx/fpk/fntermx_v1.1.9.fpk",
-              "sha256": "bbbdc5e85f2ba63567038f0e66c0780eea40cf585260d393f217c7cafadcc6d0",
-              "size": 29938351
-            }
-          }
-        }
-      }
-    },
-    "picoclaw": {
-      "display_name": "PicoClaw",
-      "desc": "皮皮虾，超轻量级个人 AI 助手，支持多种 LLM 提供商，比小龙虾更小、更轻快、更安全。",
-      "platform": ["all"],
-      "categories": ["AI赋能"],
-      "icon_url": "./picoclaw/ICON.PNG",
-      "preview_urls": [
-        "./picoclaw/Preview/1.png",
-        "./picoclaw/Preview/2.png",
-        "./picoclaw/Preview/3.png"
-      ],
-      "readme_url": "./picoclaw/README.md",
-      "bug_report_url": "https://github.com/EWEDLCM/FnDepot/issues",
-      "maintainer": "Sipeed",
-      "maintainer_url": "https://picoclaw.io",
-      "distributor": "EWEDL",
-      "distributor_url": "https://mp.weixin.qq.com/mp/appmsgalbum?__biz=Mzk0MzY4NjAyNw==&action=getalbum&album_id=4241788136759492623",
-      "run_as": "package",
-      "install_type": "",
-      "is_docker": false,
-      "service_port": "18800",
-      "releases": {
-        "0.3.1": {
-          "changelog": "模型提供商新增 NEAR AI Cloud 支持，新增可配置远程定时任务命令与更灵活的 Channel 频道配置；改进模型/Provider 错误处理、原生搜索与 Brave/Web 搜索诊断反馈及 Gateway 启动日志；修复 Evolution 心跳冷启动、原子文件锁、WebSocket/Base64 资源释放、Telegram 论坛话题、Gemini 思考签名等问题，并加固入站媒体文件与 Web 抓取处理。",
-          "updated_at": "2026-09-05T14:02:46+08:00",
-          "os_min_version": "1.0.0",
+        "2.0.1": {
+          "changelog": "因 2.0.0 安装包存在缺陷（激活与试用误报「跨站请求被拒绝」、歌单下载解析报错），已下架撤包；以上问题均已在 2.0.1 修复。包含 2.0.0 全部新功能：面板七页重做、曲库洗版、歌单下载、一键 72 小时试用、双保存路径与目录选择等。覆盖安装保留配置、收藏、音源与授权状态。",
+          "updated_at": "2026-12-19T00:19:37+00:00",
           "packages": {
             "all": {
-              "download_url": "./picoclaw/picoclaw.fpk",
-              "sha256": "9553e8f3ad0036219f07d37329838cd0e36da20921242b63dbc5c5768411efb6",
-              "size": 45498007
+              "download_url": "https://github.com/Traceci/fnmusic-pro/releases/download/v2.0.1/fnmusic-pro-2.0.1.fpk",
+              "sha256": "823f5e5b3fa2b8d76b1cad6f20f64a2e3910885dbec6cb29e100732bcd621404",
+              "size": 2267113
             }
           }
-        }
-      }
-    },
-    "flatcms": {
-      "display_name": "FlatCMS-极速建站",
-      "desc": "极速创建和管理个人网站，支持三级目录导航、移动端管理、多语言、Markdown 导入和 ZIP 离线备份。",
-      "platform": ["x86"],
-      "categories": ["编程开发"],
-      "icon_url": "./flatcms/ICON.PNG",
-      "readme_url": "./flatcms/README.md",
-      "bug_report_url": "https://github.com/EWEDLCM/FnDepot/issues",
-      "maintainer": "青团",
-      "maintainer_url": "http://qdnas.icu/",
-      "distributor": "青团",
-      "distributor_url": "http://qdnas.icu/",
-      "run_as": "package",
-      "install_type": "",
-      "is_docker": false,
-      "service_port": "",
-      "releases": {
-        "1.0.5": {
-          "changelog": "更新至 1.0.5。",
-          "updated_at": "2026-04-29T16:56:16+08:00",
-          "packages": {
-            "x86": {
-              "download_url": "./flatcms/flatcms.fpk",
-              "sha256": "f19d18c233a1dbaea4217cf8660f8de5e82dc646a60f8e497c4b421ecfc12252",
-              "size": 11596921
-            }
-          }
-        }
-      }
-    },
-    "flatnas": {
-      "display_name": "FlatNas导航",
-      "desc": "支持多端同步的个人导航页与仪表盘，提供文件传输、备忘录、RSS、日历、天气和待办等组件。",
-      "platform": ["all"],
-      "categories": ["生活服务"],
-      "icon_url": "./flatnas/ICON.PNG",
-      "preview_urls": [
-        "./flatnas/Preview/1.png",
-        "./flatnas/Preview/2.png"
-      ],
-      "readme_url": "./flatnas/README.md",
-      "bug_report_url": "https://github.com/EWEDLCM/FnDepot/issues",
-      "maintainer": "青团",
-      "maintainer_url": "https://flatnas.top/",
-      "distributor": "装大领导惨被怼退群的普法浩先生",
-      "distributor_url": "https://flatnas.top/",
-      "run_as": "package",
-      "install_type": "",
-      "is_docker": true,
-      "service_port": "23000",
-      "releases": {
-        "1.1.3-dev3": {
-          "changelog": "更新至 1.1.3-dev3。",
-          "updated_at": "2026-05-08T22:47:46+08:00",
-          "os_min_version": "0.0.1",
+        },
+        "2.0.3": {
+          "changelog": "1、修复手机端首次播放不显示进度的问题。 2、新增 lx-hub 音源导入功能：支持自动拉取与主动推送，导入后即刻生效。 3、自建歌单支持添加在线曲目，曲目数同步更新。 4、修复部分音源清单读取不全的问题，导入与检测更稳定。 5、修复部分情况下退出卡住的问题，重启更顺畅。",
+          "updated_at": "2026-12-24T03:38:43+00:00",
           "packages": {
             "all": {
-              "download_url": "./flatnas/flatnas.fpk",
-              "sha256": "15e632e47bee76c6c236460257361ca610a1ac47d3c267ba97bf37ae9f1f8c8b",
-              "size": 221064
+              "download_url": "./fnmusic-pro/fnmusic-pro-2.0.3.fpk",
+              "sha256": "570f8e36adcca5c34f58ab8b0a70019b6468a29b23ce4092cd2b468457961756",
+              "size": 2469603
             }
           }
         }
