@@ -1,4 +1,3 @@
-https://github.com/0999we/FnDepot
 https://github.com/12hgl/FnDepot
 https://github.com/710850609/FnDepot
 https://github.com/839042890/fnmusic-kugou-pro
@@ -37,6 +36,7 @@ https://github.com/chenpingonline/FnDepot
 https://github.com/chens-hi/FnDepot
 https://github.com/chuanwen168/FnDepot
 https://github.com/cliii-one/FnDepot
+https://github.com/cmbya/FnDepot
 https://github.com/ctllo-bit/FnDepot
 https://github.com/firewelly/FnDepot
 https://github.com/frankluise5220/FnDepot
