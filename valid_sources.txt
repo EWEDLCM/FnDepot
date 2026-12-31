@@ -1,4 +1,5 @@
 https://github.com/12hgl/FnDepot
+https://github.com/545648820/FnDepot
 https://github.com/710850609/FnDepot
 https://github.com/839042890/fnmusic-kugou-pro
 https://github.com/ASH-C776/FnDepot
@@ -81,7 +82,6 @@ https://github.com/tnnevol/fn-os-apps
 https://github.com/tzi-shue/FnDepot
 https://github.com/upchr/FnDepot
 https://github.com/useryouyou/FnDepot
-https://github.com/w5456448820/FnDepot
 https://github.com/wangbujiangwude/fndepot-source
 https://github.com/wanjianmojun/FnDepot
 https://github.com/x1027966382/FnDepot-WorkBuddy
